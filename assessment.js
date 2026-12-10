@@ -16,7 +16,7 @@ assessmentButton.addEventListener(
     }
 
     // 診断結果表示エリアの作成
-  　resultDivision.innerText = ''
+  　resultDivision.innerText = '';
     // headerDivision の作成
     const headerDivision = document.createElement('div');
     headerDivision.setAttribute('class', 'card-header text-bg-primary');
@@ -52,6 +52,7 @@ assessmentButton.addEventListener(
     anchor.innerText = 'Tweet #あなたのいいところ';
 
     tweetDivision.appendChild(anchor);
+    tweetDivision.innerText = "";
 
     const script = document.createElement('script');
     script.setAttribute('src', 'https://platform.twitter.com/widgets.js');
@@ -59,7 +60,6 @@ assessmentButton.addEventListener(
   }
 );
 
-  'use strict';
 const answers = [
   '###userName###のいいところは声です。###userName###の特徴的な声は皆を惹きつけ、心に残ります。',
   '###userName###のいいところはまなざしです。###userName###に見つめられた人は、気になって仕方がないでしょう。',
