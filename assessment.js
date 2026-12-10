@@ -39,6 +39,7 @@ assessmentButton.addEventListener(
     resultDivision.appendChild(headerDivision);
     resultDivision.appendChild(bodyDivision);
 
+    tweetDivision.innerText = "";
     // ツイートエリアの作成
     const anchor = document.createElement('a');
     const hrefValue =
@@ -52,7 +53,7 @@ assessmentButton.addEventListener(
     anchor.innerText = 'Tweet #あなたのいいところ';
 
     tweetDivision.appendChild(anchor);
-    tweetDivision.innerText = "";
+    
 
     const script = document.createElement('script');
     script.setAttribute('src', 'https://platform.twitter.com/widgets.js');
